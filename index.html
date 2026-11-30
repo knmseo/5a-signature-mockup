@@ -11,9 +11,9 @@
 <style>
 body{margin:0;background:#F4F0E8}
 a{color:inherit}a:hover{color:#003985}
-.grid-lines{background-image:linear-gradient(to right,rgba(244,240,232,.16) 1px,transparent 1px),linear-gradient(to bottom,rgba(244,240,232,.16) 1px,transparent 1px);background-size:12.5% 100%,100% 25%}
-.hero-a{grid-column:3 / 9;grid-row:2}.hero-b{grid-column:4 / 9;grid-row:3}
-@media (max-width:760px){.hero-a,.hero-b{grid-column:1 / 9;padding-left:20px}}
+.vl{position:absolute;top:0;bottom:0;width:1px;background:rgba(244,240,232,.2)}.hl{position:absolute;left:0;right:0;height:1px;background:rgba(244,240,232,.2)}
+.hero-a{position:absolute;left:34.6%;top:32.9%;margin:.14em 0 0 .06em}.hero-b{position:absolute;right:22.2%;bottom:33%;margin-bottom:.02em}
+@media (max-width:760px){.hero-a{left:20px}.hero-b{right:20px}}
 @keyframes spin{to{transform:rotate(360deg)}}.spin{animation:spin .8s linear infinite}
 input:focus{outline:none}
 .field{display:flex;flex-direction:column;gap:4px;background:#fff;border-radius:6px;padding:12px 14px;border:1.5px solid transparent}
@@ -32,13 +32,18 @@ input:focus{outline:none}
 <section style="position:relative;height:clamp(620px,62vw,880px);border-radius:16px;overflow:hidden;background:#2A2019;color:#F4F0E8">
   <img src="assets/hero-classroom.jpg" alt="시험을 치르는 5A 시그니처 재원생들" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%">
   <div style="position:absolute;inset:0;background:rgba(36,26,19,.62)"></div>
-  <div class="grid-lines" style="position:absolute;inset:0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr))">
-    <h1 class="hero-a" style="margin:0 0 -.08em;align-self:end;font-weight:800;font-size:clamp(36px,6.1vw,92px);line-height:.98;letter-spacing:-.045em;display:flex;flex-direction:column">
-      <span style="white-space:nowrap">메디컬·서울대로 가는</span>
-      <span style="white-space:nowrap">마지막 2%를</span>
-    </h1>
-    <p class="hero-b" style="margin:0 0 -.08em;align-self:end;font-weight:800;font-size:clamp(36px,6.1vw,92px);line-height:.98;letter-spacing:-.045em;white-space:nowrap">설계하는 재수종합반</p>
+  <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none">
+    <div class="vl" style="left:22.1%"></div><div class="vl" style="left:22.7%"></div>
+    <div class="vl" style="left:34.0%"></div><div class="vl" style="left:34.6%"></div>
+    <div class="vl" style="left:65.4%"></div><div class="vl" style="left:66.0%"></div>
+    <div class="vl" style="left:77.2%"></div><div class="vl" style="left:77.8%"></div>
+    <div class="hl" style="top:31.9%"></div><div class="hl" style="top:32.9%"></div>
+    <div class="hl" style="top:67.0%"></div><div class="hl" style="top:68.0%"></div>
   </div>
+  <h1 style="margin:0;font-weight:800;font-size:clamp(34px,5.9vw,88px);line-height:1;letter-spacing:-.045em">
+    <span class="hero-a" style="display:flex;flex-direction:column"><span style="white-space:nowrap">메디컬·서울대로 가는</span><span style="white-space:nowrap">마지막 2%를</span></span>
+    <span class="hero-b" style="white-space:nowrap">설계하는 재수종합반</span>
+  </h1>
   <header style="position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:24px 28px;flex-wrap:wrap">
     <div style="display:flex;flex-direction:column;gap:18px">
       <a href="#top" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#F4F0E8">

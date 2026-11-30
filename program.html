@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#E4ECF5;color:#111418;font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;font-variant-numeric:tabular-nums;word-break:keep-all;-webkit-font-smoothing:antialiased}
+body{margin:0;overflow-x:hidden;background:#E4ECF5;color:#111418;font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;font-variant-numeric:tabular-nums;word-break:keep-all;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 img{display:block}
 .wrap{max-width:1440px;margin:0 auto;padding:0 24px}
@@ -42,7 +42,7 @@ img{display:block}
   .hero .h-lineup ul{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 }
 @media (max-width:860px){
-  .c-hero-row{grid-template-columns:minmax(0,1fr)!important}.c-hero-row>div{align-items:center!important}
+  .c-hero-row{grid-template-columns:minmax(0,1fr)!important}.c-hero-row>div{align-items:center!important}.c-hero-row>div[aria-hidden]{display:none}
   .fpanel{grid-template-columns:minmax(0,1fr)!important}
   section.card[style*="grid-template-columns:minmax(0,1.2fr)"]{grid-template-columns:minmax(0,1fr)!important}
 }

@@ -26,7 +26,7 @@ input:focus{outline:none}
 .notice-row{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:20px;align-items:baseline;padding:22px 4px;text-decoration:none}
 details>summary{list-style:none;cursor:pointer}details>summary::-webkit-details-marker{display:none}
 details[open] .chev{transform:rotate(180deg)}
-.fs{height:calc(100svh - 41px - clamp(10px,2.4vw,32px));min-height:640px}.fs-row{flex:1 1 0;min-height:420px}
+.fs{height:calc(100svh - 41px - 2*clamp(10px,2.4vw,32px));min-height:640px}.fs-row{flex:1 1 0;min-height:420px}
 @media (max-width:900px){.fs{height:auto}.fs-row{flex:none}.fs-hero{display:flex;flex-direction:column}.hero-vis{bottom:auto!important;height:560px}.float-panel{position:relative!important;inset:auto!important;width:auto!important;margin:540px 12px 12px}}
 @media (max-width:640px){.notice-row{grid-template-columns:minmax(0,1fr);gap:6px}}
 </style>
@@ -105,12 +105,12 @@ details[open] .chev{transform:rotate(180deg)}
   </aside>
 </section>
 </div>
-  <div style="display:flex;flex-direction:column;align-items:center;gap:12px;padding:20px 8px 4px;text-align:center">
+  <div style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px 0;text-align:center">
     <p style="margin:0;font-size:14px;color:#5E554C">2024학년도 고양·파주 47개 고교 합격자 중 5A 출신 비율 <span style="font-size:12px">· 산출 기준: [학원 제공 자료로 표기]</span></p>
     <div style="width:100%;max-width:1000px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
-      <div style="display:flex;align-items:baseline;justify-content:center;gap:12px"><span style="font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(44px,4.8vw,76px);line-height:1;letter-spacing:-.05em;color:#003985">35%</span><span style="font-size:17px;font-weight:700">메디컬</span></div>
-      <div style="display:flex;align-items:baseline;justify-content:center;gap:12px"><span style="font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(44px,4.8vw,76px);line-height:1;letter-spacing:-.05em;color:#15110E">23%</span><span style="font-size:17px;font-weight:700">서울대</span></div>
-      <div style="display:flex;align-items:baseline;justify-content:center;gap:12px"><span style="font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(44px,4.8vw,76px);line-height:1;letter-spacing:-.05em;color:#15110E">20%</span><span style="font-size:17px;font-weight:700">연고대</span></div>
+      <div style="display:flex;align-items:baseline;justify-content:center;gap:12px"><span style="font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(40px,4.4vw,72px);line-height:1;letter-spacing:-.05em;color:#003985">35%</span><span style="font-size:17px;font-weight:700">메디컬</span></div>
+      <div style="display:flex;align-items:baseline;justify-content:center;gap:12px"><span style="font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(40px,4.4vw,72px);line-height:1;letter-spacing:-.05em;color:#15110E">23%</span><span style="font-size:17px;font-weight:700">서울대</span></div>
+      <div style="display:flex;align-items:baseline;justify-content:center;gap:12px"><span style="font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(40px,4.4vw,72px);line-height:1;letter-spacing:-.05em;color:#15110E">20%</span><span style="font-size:17px;font-weight:700">연고대</span></div>
     </div>
   </div>
 </div>

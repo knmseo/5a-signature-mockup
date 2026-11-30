@@ -12,7 +12,7 @@
 body{margin:0;background:#F4F0E8}
 a{color:inherit}a:hover{color:#003985}
 .vl{position:absolute;top:0;bottom:0;width:1px;background:rgba(244,240,232,.2)}.hl{position:absolute;left:0;right:0;height:1px;background:rgba(244,240,232,.2)}
-.hero-a{position:absolute;left:34.6%;top:32.9%;margin:.14em 0 0 .06em}.hero-b{position:absolute;right:22.2%;bottom:33%;margin-bottom:.02em}
+.hero-a{position:absolute;left:22.7%;top:32.9%;margin:.14em 0 0 .06em}.hero-b{position:absolute;right:34.6%;bottom:33%;margin-bottom:.02em}
 @media (max-width:760px){.hero-a{left:20px}.hero-b{right:20px}}
 @keyframes spin{to{transform:rotate(360deg)}}.spin{animation:spin .8s linear infinite}
 input:focus{outline:none}
@@ -35,6 +35,8 @@ details[open] .chev{transform:rotate(180deg)}
 
 <div style="font-family:'Noto Sans KR','Inter Tight',sans-serif;color:#15110E;background:#F4F0E8;font-variant-numeric:tabular-nums;word-break:keep-all;padding:clamp(10px,2.4vw,32px);box-sizing:border-box">
 
+<!-- FIRST SCREEN -->
+<div style="min-height:calc(100svh - 64px);display:flex;flex-direction:column">
 <!-- NOTICE STRIP -->
 <section aria-labelledby="notice-strip-h" style="max-width:1240px;margin:0 auto 18px;padding:6px 8px 2px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center">
   <h2 id="notice-strip-h" style="margin:0;font-size:15px;font-weight:800;color:#003985">공지</h2>
@@ -45,7 +47,8 @@ details[open] .chev{transform:rotate(180deg)}
   </ul>
   <a href="notice.html" style="display:flex;align-items:center;gap:6px;font-size:14px;font-weight:700;text-decoration:none;min-height:44px">전체 보기<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </section>
-<section style="position:relative;height:clamp(620px,62vw,880px);border-radius:16px;overflow:hidden;background:#2A2019;color:#F4F0E8">
+<div style="flex:1;display:flex;flex-wrap:wrap;gap:12px;min-height:460px">
+<section style="position:relative;flex:1 1 560px;min-height:460px;border-radius:16px;overflow:hidden;background:#2A2019;color:#F4F0E8">
   <img src="assets/hero-classroom.jpg" alt="시험을 치르는 5A 시그니처 재원생들" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%">
   <div style="position:absolute;inset:0;background:rgba(36,26,19,.62)"></div>
   <div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none">
@@ -56,7 +59,7 @@ details[open] .chev{transform:rotate(180deg)}
     <div class="hl" style="top:31.9%"></div><div class="hl" style="top:32.9%"></div>
     <div class="hl" style="top:67.0%"></div><div class="hl" style="top:68.0%"></div>
   </div>
-  <h1 style="margin:0;font-weight:800;font-size:clamp(28px,4.5vw,70px);line-height:1;letter-spacing:-.045em">
+  <h1 style="margin:0;font-weight:800;font-size:clamp(28px,3.7vw,60px);line-height:1;letter-spacing:-.045em">
     <span class="hero-a" style="display:flex;flex-direction:column"><span style="white-space:nowrap">메디컬·서울대로 가는</span><span style="white-space:nowrap">마지막 2%를</span></span>
     <span class="hero-b" style="white-space:nowrap">설계하는 재수종합반</span>
   </h1>
@@ -72,68 +75,45 @@ details[open] .chev{transform:rotate(180deg)}
     <span style="font-family:'Inter Tight',sans-serif;letter-spacing:.06em">SCROLL DOWN TO EXPLORE</span>
   </div>
 </section>
-<!-- APPLY -->
-<section aria-labelledby="apply-h" style="max-width:1240px;margin:0 auto;padding:96px 20px 8px;display:flex;flex-direction:column;gap:28px">
-  <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap">
-    <h2 id="apply-h" style="margin:0;font-size:clamp(28px,3vw,40px);font-weight:800;letter-spacing:-.03em">지금 신청할 수 있는 것</h2>
-    <a href="notice.html" style="display:flex;align-items:center;gap:6px;font-size:14px;font-weight:700;text-decoration:none;min-height:44px">공지 전체 보기<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <aside aria-labelledby="apply-h" style="flex:0 1 380px;min-width:300px;background:#EAE4D9;border-radius:16px;padding:10px;box-sizing:border-box;display:flex;flex-direction:column;gap:4px;overflow:auto">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 12px 8px">
+      <h2 id="apply-h" style="margin:0;font-size:22px;font-weight:800;letter-spacing:-.03em">지금 신청</h2>
+      <a href="notice.html" style="font-size:13px;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:4px;min-height:44px">공지 전체<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+      <a href="#consult" style="background:#003985;color:#F4F0E8;border-radius:8px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px;text-decoration:none">
+        <span style="display:flex;align-items:center;gap:8px"><span style="background:#F4F0E8;color:#003985;font-size:11px;font-weight:700;padding:2px 7px;border-radius:4px">접수중</span><span style="font-size:13px;color:#D6DEEC">상시 접수</span></span>
+        <strong style="font-size:19px;letter-spacing:-.02em">2028 재수종합반 상담 예약</strong>
+        <span style="font-size:13px;line-height:1.6;color:#D6DEEC">재원생·비재원생 모두 신청 가능합니다. 상담 후 입학 일정을 안내해 드립니다.</span>
+        <span style="margin-top:6px;align-self:flex-start;display:flex;align-items:center;gap:8px;background:#F4F0E8;color:#15110E;padding:10px 14px;border-radius:4px;font-size:14px;font-weight:800">상담 예약<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a href="notice.html#winter-social"  style="color:#15110E;border-radius:8px;padding:14px 12px;display:flex;align-items:center;gap:14px;text-decoration:none">
+        <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:5px">
+          <span style="display:flex;align-items:center;gap:8px"><span style="background:#003985;color:#F4F0E8;font-size:11px;font-weight:700;padding:2px 7px;border-radius:4px">접수중</span><span style="font-size:13px;color:#6B6157">신청기간 개강 전까지</span></span>
+          <strong style="font-size:16px;letter-spacing:-.01em;line-height:1.4">통합사회 최적T 2027 겨울 단과</strong>
+        </span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="notice.html#lineup"  style="color:#15110E;border-radius:8px;padding:14px 12px;display:flex;align-items:center;gap:14px;text-decoration:none">
+        <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:5px">
+          <span style="display:flex;align-items:center;gap:8px"><span style="background:#003985;color:#F4F0E8;font-size:11px;font-weight:700;padding:2px 7px;border-radius:4px">접수중</span><span style="font-size:13px;color:#6B6157">신청기간 강좌별 개강 전까지</span></span>
+          <strong style="font-size:16px;letter-spacing:-.01em;line-height:1.4">2027 겨울 단과 (통합과학 김성도 외)</strong>
+        </span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="notice.html#seminar" aria-disabled="true" tabindex="-1" style="color:#6B6157;border-radius:8px;padding:14px 12px;display:flex;align-items:center;gap:14px;text-decoration:none;pointer-events:none">
+        <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:5px">
+          <span style="display:flex;align-items:center;gap:8px"><span style="background:#E1D9CC;color:#6B6157;font-size:11px;font-weight:700;padding:2px 7px;border-radius:4px">마감</span><span style="font-size:13px;color:#6B6157">신청기간 2026.10.24 – 2026.10.29</span></span>
+          <strong style="font-size:16px;letter-spacing:-.01em;line-height:1.4">2027 겨울 단과 설명회</strong>
+        </span><span style="font-size:13px;font-weight:700">마감</span>
+      </a>
+  </aside>
+</div>
+  <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 40px;padding:22px 8px 4px">
+    <p style="margin:0;max-width:260px;font-size:14px;line-height:1.6;color:#5E554C">2024학년도 고양·파주 47개 고교 합격자 중 5A 출신 비율<br><span style="font-size:12px">산출 기준: [학원 제공 자료로 표기]</span></p>
+    <div style="display:flex;align-items:baseline;gap:12px"><span style="font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(44px,4.6vw,72px);line-height:1;letter-spacing:-.05em;color:#003985">35%</span><span style="font-size:16px;font-weight:700">메디컬</span></div>
+    <div style="display:flex;align-items:baseline;gap:12px"><span style="font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(44px,4.6vw,72px);line-height:1;letter-spacing:-.05em;color:#15110E">23%</span><span style="font-size:16px;font-weight:700">서울대</span></div>
+    <div style="display:flex;align-items:baseline;gap:12px"><span style="font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(44px,4.6vw,72px);line-height:1;letter-spacing:-.05em;color:#15110E">20%</span><span style="font-size:16px;font-weight:700">연고대</span></div>
   </div>
-  <div style="display:flex;flex-direction:column;gap:12px">
-    <article style="background:#15110E;color:#F4F0E8;border-radius:16px;padding:28px 28px 24px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center">
-      <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:10px">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <span style="background:#F4F0E8;color:#003985;font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px">접수중</span>
-          <h3 style="margin:0;font-size:clamp(19px,1.8vw,23px);font-weight:800;letter-spacing:-.02em">2028 재수종합반 상담 예약</h3>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.7;color:#D6CFC4">재원생·비재원생 모두 신청 가능합니다. 상담 후 입학 일정을 안내해 드립니다.</p>
-        <p style="margin:0;font-size:14px;color:#B9AE9F;display:flex;gap:14px"><span>신청기간</span><span style="font-weight:700">상시 접수</span></p>
-      </div>
-      <a href="#consult"  style="background:#F4F0E8;color:#15110E;display:flex;align-items:center;gap:8px;padding:14px 22px;border-radius:8px;font-size:15px;font-weight:800;text-decoration:none;white-space:nowrap">상담 예약<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </article>
-    <article style="background:#EAE4D9;color:#15110E;border-radius:16px;padding:28px 28px 24px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center">
-      <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:10px">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <span style="background:#003985;color:#F4F0E8;font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px">접수중</span>
-          <h3 style="margin:0;font-size:clamp(19px,1.8vw,23px);font-weight:800;letter-spacing:-.02em">통합사회 최적T 2027 겨울 단과</h3>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.7;color:#3B342D">일산 5A · 금요일 18:30–22:00 · 12월 25일 개강</p>
-        <p style="margin:0;font-size:14px;color:#5E554C;display:flex;gap:14px"><span>신청기간</span><span style="font-weight:700">개강 전까지</span></p>
-      </div>
-      <a href="notice.html#winter-social"  style="background:#003985;color:#F4F0E8;display:flex;align-items:center;gap:8px;padding:14px 22px;border-radius:8px;font-size:15px;font-weight:800;text-decoration:none;white-space:nowrap">바로가기<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </article>
-    <article style="background:#EAE4D9;color:#15110E;border-radius:16px;padding:28px 28px 24px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center">
-      <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:10px">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <span style="background:#003985;color:#F4F0E8;font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px">접수중</span>
-          <h3 style="margin:0;font-size:clamp(19px,1.8vw,23px);font-weight:800;letter-spacing:-.02em">2027 겨울 단과 (통합과학 김성도 외)</h3>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.7;color:#3B342D">12월부터 강좌별로 차례로 개강합니다. 강의실 사정상 인원 제한이 있습니다.</p>
-        <p style="margin:0;font-size:14px;color:#5E554C;display:flex;gap:14px"><span>신청기간</span><span style="font-weight:700">강좌별 개강 전까지</span></p>
-      </div>
-      <a href="notice.html#lineup"  style="background:#003985;color:#F4F0E8;display:flex;align-items:center;gap:8px;padding:14px 22px;border-radius:8px;font-size:15px;font-weight:800;text-decoration:none;white-space:nowrap">바로가기<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </article>
-    <article style="background:#EFEAE1;color:#6B6157;border-radius:16px;padding:28px 28px 24px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center">
-      <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:10px">
-        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <span style="background:#E6DFD3;color:#6B6157;font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px">마감</span>
-          <h3 style="margin:0;font-size:clamp(19px,1.8vw,23px);font-weight:800;letter-spacing:-.02em">2027 겨울 단과 설명회</h3>
-        </div>
-        <p style="margin:0;font-size:15px;line-height:1.7;color:#6B6157">10월 29일(목) 오후 2시 · 5A시그니처학원 5층 · 고2·고3 대상</p>
-        <p style="margin:0;font-size:14px;color:#6B6157;display:flex;gap:14px"><span>신청기간</span><span style="font-weight:700">2026.10.24 – 2026.10.29</span></p>
-      </div>
-      <a href="notice.html#seminar" aria-disabled="true" tabindex="-1" style="background:#E6DFD3;color:#6B6157;pointer-events:none;display:flex;align-items:center;gap:8px;padding:14px 22px;border-radius:8px;font-size:15px;font-weight:800;text-decoration:none;white-space:nowrap">마감</a>
-    </article>
-  </div>
-</section>
-<section style="max-width:1240px;margin:0 auto;padding:128px 20px 112px;display:flex;flex-direction:column;gap:48px">
-  <h2 style="margin:0;max-width:760px;font-size:clamp(28px,3vw,40px);font-weight:800;line-height:1.3;letter-spacing:-.03em;text-wrap:balance">2024학년도 고양·파주 47개 고교 합격자 중, 5A 출신의 비율</h2>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px">
-    <div style="display:flex;flex-direction:column;gap:10px"><span style="font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(84px,9vw,136px);line-height:.9;letter-spacing:-.05em;color:#003985">35%</span><span style="font-size:18px;font-weight:700">메디컬</span></div>
-    <div style="display:flex;flex-direction:column;gap:10px"><span style="font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(84px,9vw,136px);line-height:.9;letter-spacing:-.05em">23%</span><span style="font-size:18px;font-weight:700">서울대</span></div>
-    <div style="display:flex;flex-direction:column;gap:10px"><span style="font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(84px,9vw,136px);line-height:.9;letter-spacing:-.05em">20%</span><span style="font-size:18px;font-weight:700">연고대</span></div>
-  </div>
-  <p style="margin:0;font-size:13px;color:#5E554C">산출 기준: [학원 제공 자료로 표기]</p>
-</section>
+</div>
+<div style="height:96px"></div>
 <!-- EXPLORE -->
 <section style="max-width:1240px;margin:0 auto;padding:0 20px 120px">
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>5A 시그니처 · 홈페이지 디자인 시안</title>
+<title>5A 시그니처 · 일산 재수종합반 (디자인 시안)</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -20,6 +20,13 @@ input:focus{outline:none}
 .field.bad{border-color:#A3261B}.flabel{font-size:13px;font-weight:700;color:#5E554C}
 .field input{border:none;background:transparent;font:inherit;font-size:17px;padding:2px 0;color:#15110E}
 .err{font-size:13px;color:#A3261B;padding:0 4px}[hidden]{display:none!important}#done:not([hidden]){display:flex}
+.nav a{border:1.5px solid currentColor;padding:7px 10px;font-size:13px;font-weight:700;text-decoration:none}
+.nav a[aria-current=page]{background:#F4F0E8;color:#15110E;border-color:#F4F0E8}
+.nav a:hover{color:inherit;opacity:.8}
+.notice-row{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:20px;align-items:baseline;padding:22px 4px;text-decoration:none}
+details>summary{list-style:none;cursor:pointer}details>summary::-webkit-details-marker{display:none}
+details[open] .chev{transform:rotate(180deg)}
+@media (max-width:640px){.notice-row{grid-template-columns:minmax(0,1fr);gap:6px}}
 </style>
 
 </head>
@@ -28,7 +35,16 @@ input:focus{outline:none}
 
 <div style="font-family:'Noto Sans KR','Inter Tight',sans-serif;color:#15110E;background:#F4F0E8;font-variant-numeric:tabular-nums;word-break:keep-all;padding:clamp(10px,2.4vw,32px);box-sizing:border-box">
 
-<!-- HERO -->
+<!-- NOTICE STRIP -->
+<section aria-labelledby="notice-strip-h" style="max-width:1240px;margin:0 auto 18px;padding:6px 8px 2px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center">
+  <h2 id="notice-strip-h" style="margin:0;font-size:15px;font-weight:800;color:#003985">공지</h2>
+  <ul style="list-style:none;margin:0;padding:0;flex:1 1 600px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px 28px">
+    <li><a href="notice.html#fee" style="display:flex;align-items:center;gap:10px;text-decoration:none;font-size:14px;font-weight:500;min-height:44px"><span style="display:inline-block;font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px;background:#003985;color:#F4F0E8;border-width:1px;white-space:nowrap">고정</span><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">학원등록번호 및 수강료 안내</span><span style="margin-left:auto;font-size:13px;color:#5E554C;white-space:nowrap"></span></a></li>
+    <li><a href="notice.html#winter-social" style="display:flex;align-items:center;gap:10px;text-decoration:none;font-size:14px;font-weight:500;min-height:44px"><span style="display:inline-block;font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px;background:#E6DFD3;color:#15110E;border-width:1px;white-space:nowrap">단과</span><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">통합사회 최적T 2027 겨울 시간표</span><span style="margin-left:auto;font-size:13px;color:#5E554C;white-space:nowrap">11.29</span></a></li>
+    <li><a href="notice.html#lineup" style="display:flex;align-items:center;gap:10px;text-decoration:none;font-size:14px;font-weight:500;min-height:44px"><span style="display:inline-block;font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px;background:#E6DFD3;color:#15110E;border-width:1px;white-space:nowrap">단과</span><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">2027 단과 라인업 공개</span><span style="margin-left:auto;font-size:13px;color:#5E554C;white-space:nowrap">11.10</span></a></li>
+  </ul>
+  <a href="notice.html" style="display:flex;align-items:center;gap:6px;font-size:14px;font-weight:700;text-decoration:none;min-height:44px">전체 보기<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</section>
 <section style="position:relative;height:clamp(620px,62vw,880px);border-radius:16px;overflow:hidden;background:#2A2019;color:#F4F0E8">
   <img src="assets/hero-classroom.jpg" alt="시험을 치르는 5A 시그니처 재원생들" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%">
   <div style="position:absolute;inset:0;background:rgba(36,26,19,.62)"></div>
@@ -46,27 +62,16 @@ input:focus{outline:none}
   </h1>
   <header style="position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:24px 28px;flex-wrap:wrap">
     <div style="display:flex;flex-direction:column;gap:18px">
-      <a href="#top" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#F4F0E8">
-        <img src="assets/logo-badge.png" alt="" style="width:40px;height:40px">
-        <span style="font-family:'Inter Tight',sans-serif;font-weight:600;font-size:22px;letter-spacing:.2em">5A SIGNATURE</span>
-      </a>
-      <nav aria-label="주요 메뉴" style="display:flex;gap:6px;flex-wrap:wrap">
-        <a href="#program" style="border:1.5px solid #F4F0E8;padding:7px 10px;font-size:13px;font-weight:700;text-decoration:none;color:#F4F0E8">S.F 프로그램</a>
-        <a href="#faculty" style="border:1.5px solid #F4F0E8;padding:7px 10px;font-size:13px;font-weight:700;text-decoration:none;color:#F4F0E8">강사진</a>
-        <a href="#space" style="border:1.5px solid #F4F0E8;padding:7px 10px;font-size:13px;font-weight:700;text-decoration:none;color:#F4F0E8">공간</a>
-      </nav>
+      <a href="index.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#F4F0E8"><img src="assets/logo-badge.png" alt="" style="width:40px;height:40px"><span style="font-family:'Inter Tight',sans-serif;font-weight:600;font-size:22px;letter-spacing:.2em">5A SIGNATURE</span></a>
+      <nav class="nav" aria-label="주요 메뉴" style="display:flex;gap:6px;flex-wrap:wrap;color:#F4F0E8"><a href="notice.html">공지</a><a href="program.html">S.F 프로그램</a><a href="faculty.html">강사진</a><a href="space.html">공간</a></nav>
     </div>
-    <a href="#consult" style="display:flex;align-items:center;gap:10px;background:#F4F0E8;color:#15110E;padding:14px 20px;font-size:15px;font-weight:800;text-decoration:none">상담 예약
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-    </a>
+    <a href="#consult" style="display:flex;align-items:center;gap:10px;background:#F4F0E8;color:#15110E;padding:14px 20px;font-size:15px;font-weight:800;text-decoration:none">상담 예약<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </header>
   <div style="position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:0 28px 22px;font-size:13px;font-weight:700">
     <span>일산 · 2028 수능 · 상위권 재수종합반</span>
     <span style="font-family:'Inter Tight',sans-serif;letter-spacing:.06em">SCROLL DOWN TO EXPLORE</span>
   </div>
 </section>
-
-<!-- RESULTS -->
 <section style="max-width:1240px;margin:0 auto;padding:128px 20px 112px;display:flex;flex-direction:column;gap:48px">
   <h2 style="margin:0;max-width:760px;font-size:clamp(28px,3vw,40px);font-weight:800;line-height:1.3;letter-spacing:-.03em;text-wrap:balance">2024학년도 고양·파주 47개 고교 합격자 중, 5A 출신의 비율</h2>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px">
@@ -76,74 +81,14 @@ input:focus{outline:none}
   </div>
   <p style="margin:0;font-size:13px;color:#5E554C">산출 기준: [학원 제공 자료로 표기]</p>
 </section>
-
-<!-- PROGRAM (main feature) -->
-<section id="program" style="background:#15110E;color:#F4F0E8;border-radius:16px;padding:8px">
-  <div style="max-width:1240px;margin:0 auto;padding:112px 20px 32px;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-end">
-    <h2 style="margin:0;font-size:clamp(40px,5vw,72px);font-weight:800;line-height:1.05;letter-spacing:-.045em;text-wrap:balance;max-width:760px">매주 같은 시간, 수능과 같은 조건으로.</h2>
-    <p style="margin:0;max-width:400px;font-size:16px;line-height:1.75;color:#C9BFB1">S.F(Signature Final)는 공부량이 아니라 생체 리듬을 수능 시간표에 맞추는 재원생 전용 프로그램입니다.</p>
-  </div>
-  <div style="max-width:1240px;margin:0 auto;padding:40px 20px 104px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">
-    <div style="display:flex;flex-direction:column;gap:10px">
-      <span style="font-size:15px;font-weight:700;color:#C9BFB1;padding:0 4px 6px">월요일</span>
-      <div style="background:#003985;border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:6px;min-height:150px"><span style="font-family:'Inter Tight',sans-serif;font-size:32px;font-weight:600;letter-spacing:-.02em">08:40</span><strong style="font-size:17px">국어 선택과목 모의고사</strong><span style="font-size:14px;line-height:1.6;color:#D6DEEC">수능에서 가장 긴장되는 시간을 매주 연습합니다.</span></div>
-      <div style="background:#2A231D;border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Inter Tight',sans-serif;font-size:32px;font-weight:600;letter-spacing:-.02em">13:15</span><strong style="font-size:17px">영어 듣기 · 독해</strong><span style="font-size:14px;line-height:1.6;color:#C9BFB1">수능과 같은 시간대, 듣기와 독해를 함께.</span></div>
-    </div>
-    <div style="display:flex;flex-direction:column;gap:10px">
-      <span style="font-size:15px;font-weight:700;color:#C9BFB1;padding:0 4px 6px">화요일</span>
-      <div style="background:#2A231D;border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Inter Tight',sans-serif;font-size:32px;font-weight:600;letter-spacing:-.02em">13:15</span><strong style="font-size:17px">DICHOMATH</strong><span style="font-size:14px;line-height:1.6;color:#C9BFB1">확통·미적 선택과목만 따로 치르는 모의고사.</span></div>
-      <div style="background:#2A231D;border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Inter Tight',sans-serif;font-size:32px;font-weight:600;letter-spacing:-.02em">16:35</span><strong style="font-size:17px">탐구 모의고사</strong><span style="font-size:14px;line-height:1.6;color:#C9BFB1">집중력이 바닥난 시간, 수능 탐구와 같은 조건.</span></div>
-    </div>
-    <div style="display:flex;flex-direction:column;gap:10px">
-      <span style="font-size:15px;font-weight:700;color:#C9BFB1;padding:0 4px 6px">목요일</span>
-      <div style="background:#2A231D;border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Inter Tight',sans-serif;font-size:32px;font-weight:600;letter-spacing:-.02em">13:00</span><strong style="font-size:17px">수학 22 모의고사</strong><span style="font-size:14px;line-height:1.6;color:#C9BFB1">공통 22문항을 70분 안에.</span></div>
-    </div>
-    <div style="display:flex;flex-direction:column;gap:10px">
-      <span style="font-size:15px;font-weight:700;color:#C9BFB1;padding:0 4px 6px">금요일</span>
-      <div style="background:#2A231D;border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Inter Tight',sans-serif;font-size:32px;font-weight:600;letter-spacing:-.02em">10:20</span><strong style="font-size:17px">HOLOSMATH</strong><span style="font-size:14px;line-height:1.6;color:#C9BFB1">100분 30문항, 끝나면 멘토와 바로 질의응답.</span></div>
-    </div>
-    <div style="display:flex;flex-direction:column;gap:10px">
-      <span style="font-size:15px;font-weight:700;color:#C9BFB1;padding:0 4px 6px">월–토</span>
-      <div style="background:#F4F0E8;color:#15110E;border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Inter Tight',sans-serif;font-size:32px;font-weight:600;letter-spacing:-.02em">~23:50</span><strong style="font-size:17px">다크템플러</strong><span style="font-size:14px;line-height:1.6;color:#5E554C">22시 이후 연장 자습. 선착순 마감.</span></div>
-    </div>
+<!-- EXPLORE -->
+<section style="max-width:1240px;margin:0 auto;padding:0 20px 120px">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
+    <a href="program.html" style="background:#15110E;color:#F4F0E8;border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:0;text-decoration:none;min-height:260px"><div style="padding:22px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1"><span style="font-size:14px;font-weight:700;opacity:.75">S.F 프로그램</span><strong style="font-size:24px;line-height:1.35;letter-spacing:-.02em;text-wrap:balance">매주 같은 시간, 수능과 같은 조건으로.</strong><span style="margin-top:auto;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;padding-top:16px">자세히 보기<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    <a href="faculty.html" style="background:#EAE4D9;color:#15110E;border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:0;text-decoration:none;min-height:260px"><div style="padding:22px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1"><span style="font-size:14px;font-weight:700;opacity:.75">강사진</span><strong style="font-size:24px;line-height:1.35;letter-spacing:-.02em;text-wrap:balance">대치동의 강의를, 일산의 자리에서.</strong><span style="margin-top:auto;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;padding-top:16px">자세히 보기<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    <a href="space.html" style="background:#EAE4D9;color:#15110E;border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:0;text-decoration:none;min-height:260px"><img src="assets/study-hall.jpg" alt="" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;display:block;background:#D9D0C2"><div style="padding:22px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1"><span style="font-size:14px;font-weight:700;opacity:.75">공간</span><strong style="font-size:24px;line-height:1.35;letter-spacing:-.02em;text-wrap:balance">08:10부터 23:50까지 머무는 자리.</strong><span style="margin-top:auto;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;padding-top:16px">자세히 보기<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
   </div>
 </section>
-
-<!-- FACULTY -->
-<section id="faculty" style="max-width:1240px;margin:0 auto;padding:128px 20px 112px;display:flex;flex-direction:column;gap:56px">
-  <h2 style="margin:0;font-size:clamp(40px,5vw,72px);font-weight:800;line-height:1.05;letter-spacing:-.045em;text-wrap:balance">대치동의 강의를,<br>일산의 자리에서.</h2>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));column-gap:64px;row-gap:28px">
-    <div style="display:flex;align-items:baseline;gap:20px"><span style="width:96px;flex-shrink:0;font-size:15px;color:#5E554C">통합사회</span><strong style="font-size:30px;letter-spacing:-.02em">최적</strong></div>
-    <div style="display:flex;align-items:baseline;gap:20px"><span style="width:96px;flex-shrink:0;font-size:15px;color:#5E554C">통합과학</span><strong style="font-size:30px;letter-spacing:-.02em">김성도</strong></div>
-    <div style="display:flex;align-items:baseline;gap:20px"><span style="width:96px;flex-shrink:0;font-size:15px;color:#5E554C">국어</span><strong style="font-size:30px;letter-spacing:-.02em">방동진</strong><span style="font-size:15px;color:#5E554C">시대인재</span></div>
-    <div style="display:flex;align-items:baseline;gap:20px"><span style="width:96px;flex-shrink:0;font-size:15px;color:#5E554C">영어</span><strong style="font-size:30px;letter-spacing:-.02em">박정은</strong><span style="font-size:15px;color:#5E554C">강남하이퍼</span></div>
-    <div style="display:flex;align-items:baseline;gap:20px"><span style="width:96px;flex-shrink:0;font-size:15px;color:#5E554C">수학</span><strong style="font-size:30px;letter-spacing:-.02em">이상훈</strong><span style="font-size:15px;color:#5E554C">강남대성</span></div>
-    <div style="display:flex;align-items:baseline;gap:20px"><span style="width:96px;flex-shrink:0;font-size:15px;color:#5E554C">수리논술</span><strong style="font-size:30px;letter-spacing:-.02em">한성은</strong></div>
-  </div>
-  <div style="display:flex;flex-wrap:wrap;gap:48px;padding-top:40px">
-    <p style="margin:0;flex:1 1 360px;font-size:clamp(22px,2.2vw,28px);font-weight:700;line-height:1.5;letter-spacing:-.02em;text-wrap:balance">5A학습센터 출신 메디컬·서울대 멘토가 같은 학교 후배를 1:1로 관리합니다.</p>
-    <div style="flex:1 1 360px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px;font-size:17px">
-      <span><strong>생활관리</strong></span><span><strong>학습관리</strong></span><span><strong>입시관리</strong></span><span><strong>멘탈관리</strong></span>
-    </div>
-  </div>
-</section>
-
-<!-- SPACE -->
-<section id="space" style="max-width:1240px;margin:0 auto;padding:16px 20px 128px;display:flex;flex-direction:column;gap:40px">
-  <h2 style="margin:0;font-size:clamp(40px,5vw,72px);font-weight:800;line-height:1.05;letter-spacing:-.045em;text-wrap:balance">08:10부터 23:50까지<br>머무는 자리.</h2>
-  <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">
-    <figure style="margin:0;grid-column:span 2;display:flex;flex-direction:column;gap:10px"><img src="assets/study-hall.jpg" alt="5층 강의실에서 모의고사를 치르는 재원생들" style="width:100%;aspect-ratio:12/7;object-fit:cover;border-radius:12px;background:#E2DACD;display:block"><figcaption style="font-size:14px;color:#5E554C">5층 강의실 · S.F 탐구 모의고사</figcaption></figure>
-    <figure style="margin:0;display:flex;flex-direction:column;gap:10px"><img src="assets/aisle.jpg" alt="자습 중인 재원생들" style="width:100%;aspect-ratio:12/14.6;object-fit:cover;border-radius:12px;background:#E2DACD;display:block"><figcaption style="font-size:14px;color:#5E554C">자습실</figcaption></figure>
-  </div>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px">
-    <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px">현대리바트 책상</strong><span style="font-size:15px;line-height:1.6;color:#5E554C">유해물질 없는 검증된 소재</span></div>
-    <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px">시디즈 의자</strong><span style="font-size:15px;line-height:1.6;color:#5E554C">장시간에도 편안한 자세</span></div>
-    <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px">IoT 공기정화</strong><span style="font-size:15px;line-height:1.6;color:#5E554C">실내 공기 상시 관리</span></div>
-    <div style="display:flex;flex-direction:column;gap:6px"><strong style="font-size:18px">바닥 난방</strong><span style="font-size:15px;line-height:1.6;color:#5E554C">건조하지 않은 겨울 강의실</span></div>
-  </div>
-</section>
-
-<!-- CONSULT -->
 <section id="consult" style="background:#003985;color:#F4F0E8;border-radius:16px">
   <div style="max-width:1240px;margin:0 auto;padding:112px 20px;display:flex;flex-wrap:wrap;gap:64px;align-items:flex-start">
     <div style="flex:1 1 380px;display:flex;flex-direction:column;gap:32px">
@@ -178,8 +123,6 @@ input:focus{outline:none}
     </div>
   </div>
 </section>
-
-<!-- FOOTER -->
 <footer style="max-width:1240px;margin:0 auto;padding:64px 20px 32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px;font-size:13px;line-height:1.9;color:#5E554C">
   <div style="display:flex;align-items:center;gap:12px">
     <img src="assets/logo-badge.png" alt="" style="width:32px;height:32px">
@@ -207,5 +150,6 @@ $('doneText').textContent='영업일 기준 24시간 안에 '+d.replace(/(\d{3})
 form.hidden=true;done.hidden=false;},1200);});
 $('reset').addEventListener('click',()=>{form.reset();tried=false;check();$('nameErr').hidden=$('phoneErr').hidden=true;$('nameBox').classList.remove('bad');$('phoneBox').classList.remove('bad');done.hidden=true;form.hidden=false;});
 </script>
+
 </body>
 </html>

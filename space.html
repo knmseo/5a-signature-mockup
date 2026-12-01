@@ -87,7 +87,10 @@ img{display:block}
 @keyframes breathe{0%,100%{transform:scale(.94);opacity:.75}50%{transform:scale(1.04);opacity:1}}
 .marquee{overflow:hidden;background:#111418;color:#A9C6EA}
 .marquee-track{display:flex;width:max-content;animation:slide 38s linear infinite}
-.marquee-track span{display:flex;align-items:center;gap:28px;padding-right:28px;font-size:clamp(20px,2vw,28px);font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+.marquee-track span{display:flex;align-items:center;gap:14px;padding-right:22px;font-size:clamp(20px,2vw,28px);font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+.marquee-track em{margin-right:8px}
+.mq-label{flex-shrink:0;align-self:stretch;display:flex;align-items:center;gap:8px;background:#A9C6EA;color:#111418;padding:0 clamp(16px,2vw,28px);font-size:clamp(15px,1.4vw,18px);font-weight:800;text-decoration:none;z-index:1}
+.mq-label small{font-size:11px;font-weight:700;background:#111418;color:#A9C6EA;padding:2px 7px;border-radius:999px}
 @keyframes slide{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.marquee-track,.halo::before{animation:none}}
 .tabbtn{background:none;border:none;color:#7C8796;font:inherit;font-size:13px;font-weight:700;padding:10px 4px;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:44px}
